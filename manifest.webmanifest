@@ -1,0 +1,10 @@
+{
+  "name": "CSP 571 Practice Lab",
+  "short_name": "Practice Lab",
+  "description": "Final exam trainer with worked solutions, drills and saved progress.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05060c",
+  "theme_color": "#05060c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

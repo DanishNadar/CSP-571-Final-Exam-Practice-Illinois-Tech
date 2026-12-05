@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="duality">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CSP 571 Practice Lab</title>
+<meta name="description" content="CSP 571 / DS 451 final exam practice lab: six numerical exams, worked solutions, weak-spot drills and saved progress.">
+<meta name="theme-color" content="#06070d">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="bg-aurora" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="sparks" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" style="stop-color:var(--a1)"/>
+      <stop offset="1" style="stop-color:var(--a2)"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark"><svg viewBox="0 0 32 32" width="22" height="22"><path d="M5 23 L12 9 L18 18 L22 12 L27 23" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="brand-text"><b>Practice Lab</b><small>CSP 571 · DS 451</small></span>
+  </a>
+  <div class="theme-switch glass" role="radiogroup" aria-label="Color theme">
+    <button class="swatch sw-duality" data-theme-pick="duality" title="Red / Blue" aria-label="Red and blue theme"></button>
+    <button class="swatch sw-crimson" data-theme-pick="crimson" title="Crimson" aria-label="Crimson theme"></button>
+    <button class="swatch sw-cobalt" data-theme-pick="cobalt" title="Cobalt" aria-label="Cobalt theme"></button>
+  </div>
+</header>
+
+<main id="app" aria-live="polite"></main>
+<div id="toasts" aria-live="assertive"></div>
+
+<script src="/data.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
